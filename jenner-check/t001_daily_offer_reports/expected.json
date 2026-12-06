@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-06T13:43:46.286755Z",
+  "_captured_run_id": "r_b6dec16b6f76440485c53b3aa62b7007",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: There were 3 observations read from the data set WORK.SENT_DAILY_SMS.",
+    "NOTE: There were 2 observations read from the data set WORK.UPLOAD_TLM.",
+    "NOTE: There were 2 observations read from the data set WORK.UPLOAD_VB."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

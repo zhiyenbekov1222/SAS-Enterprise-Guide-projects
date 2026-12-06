@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_daily_offer_reports",
+  "source_file": "prog_4_report_daily.sas",
+  "source_blob_sha": "49e5774cf3069379a3775ca5fdeffc2634ad7d6b",
+  "source_commit": "a5edb08a711418d7aa6ad46b7c4299f736959664",
+  "notes": "The four PROC REPORT steps of mReportForOffers, byte-identical, run on small inline datasets that stand in for the Oracle pass-through tables (sent_daily_sms, upload_tlm, upload_tlo, upload_vb)."
+}
