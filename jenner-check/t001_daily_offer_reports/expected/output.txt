@@ -1,0 +1,28 @@
+                                                     DAILY SENT SMS                 13:43 Sunday, December 6, 2026     1
+
+                                               push_categor                              cnt_by_se
+                    create_dttm  channel_cd    y             sms_category  tpl_cd            gment    cnt_all
+             06DEC2026:09:15:00  NTF           X-SELL        CASH          TPL_01            12000      20500
+             06DEC2026:09:15:00  NTF           X-SELL        REFIN         TPL_02             5500      20500
+             06DEC2026:09:15:00  NTF           WALKIN        CASH          TPL_03             3000      20500
+
+                                                REPORT OF UPLOAD FOR TLM            13:43 Sunday, December 6, 2026     2
+
+                                                                                        cnt_4_flo
+                    create_dttm  channel_cd            tlm_id_wf  tlm_name_wf                   w    cnt_all
+             06DEC2026:08:40:00  TLM_OUT                     101  Flow_A                     4200       6500
+             06DEC2026:08:40:00  TLM_OUT                     102  Flow_B                     2300       6500
+
+                                                REPORT OF UPLOAD FOR TLO            13:43 Sunday, December 6, 2026     3
+
+                                                                                              cnt_id_fl
+                          create_dttm  channel_cd            tlm_id_wf  tlm_name_wf                  ow
+                   06DEC2026:08:50:00  TLO_OUT                     201  Outsource_A                1800
+                   06DEC2026:08:50:00  TLO_OUT                     202  Outsource_B                 950
+
+                                             REPORT OF UPLOAD FOR VOICE BOT         13:43 Sunday, December 6, 2026     4
+
+                                                                                        cnt_4_flo
+                    create_dttm  channel_cd            tlm_id_wf  tlm_name_wf                   w    cnt_all
+             06DEC2026:09:00:00  VB_OUT                      301  Bot_A                       700       1100
+             06DEC2026:09:00:00  VB_OUT                      302  Bot_B                       400       1100
